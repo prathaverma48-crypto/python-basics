@@ -1,1 +1,5 @@
 # python-basics
+#program to add two numbers
+a= int(input("enter number 1 : "))
+b= int(input("enter number 2 : "))
+print("sum:", a+b)
